@@ -35,9 +35,11 @@
    ![圖片](https://user-images.githubusercontent.com/54584047/209917078-ae6a1e2c-8149-4965-9f9f-59f34982a107.png)
 
 
-### ＊ 字彙後面跟隨相關 Emoji（ opencc 功能）
+### ＊ 字彙後面跟隨相關 Emoji
 
 - 一般輸入文字時。
+
+- opencc 功能。
 
    ![圖片](https://user-images.githubusercontent.com/54584047/209917167-a97ecccc-210a-4b2a-a1a4-0d4ea65a59c4.png)
 
