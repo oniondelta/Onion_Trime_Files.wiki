@@ -160,7 +160,7 @@
 
 - 為上方說明之方案。
 
-### * 《洋蔥手機注音mixin2》 bpmfmobilemixin2.schema.yaml
+### ＊ 《洋蔥手機注音mixin2》 bpmfmobilemixin2.schema.yaml
 
 - 與 bpmfmobilemixins.schema.yaml 差異為取消〈大小寫〉和〈平片假名〉的〔次後綴〕，〈大小寫〉和〈平片假名〉個別都分配到一個單獨的〔語言補碼〕（聲調）：
 
@@ -176,7 +176,7 @@
 
    > 此方案較單純易理解，且〈大小寫〉和〈平片假名〉輸入準確。實際使用〈大小寫〉〈平片假名〉的調出手順上略輸另兩者（因為在上排） 。
 
-### * 《洋蔥手機注音mixin4》 bpmfmobilemixin4.schema.yaml
+### ＊ 《洋蔥手機注音mixin4》 bpmfmobilemixin4.schema.yaml
 
 - 與 bpmfmobilemixins.schema.yaml 差異為取消外語〔後綴〕都設為「空格」：
 
