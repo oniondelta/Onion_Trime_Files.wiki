@@ -13,7 +13,7 @@
 
 - 長按鍵位，會出現該鍵位上方灰色標示之一系列相關符號。
 
-- ‹› 為直出該全形標點並整句上屏，ascii_mode 下 ‹› 也還是輸出全形標點。
+- ‹標點› 為直出該全形標點並整句上屏，ascii_mode 下 ‹› 也還是輸出全形標點。
 
 - 以上兩點設置，為了讓 ascii_mode 英文模式下，標點符號輸入時，全形半形較清楚。
 
@@ -22,39 +22,49 @@
 
 ### ＊ Emoji 和顏文字符號表
 
-> 白色版面：上下滑動翻頁，左右滑動換項目。
+- 主鍵盤按「 ✽ 」。
 
-![圖片](https://user-images.githubusercontent.com/54584047/209916967-50de9488-b37f-42fb-a93d-b56c6490899d.png)
+- 白色版面：上下滑動翻頁，左右滑動換項目。
 
-> 如出現豆腐塊係因字型不包含該 emoji ，可添加字型解決。
+- 如出現豆腐塊係因字型不包含該 emoji ，可添加字型解決。
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917035-1646e452-b7d7-4a40-a3fb-da4ca6072fc4.png)
+   ![圖片](https://user-images.githubusercontent.com/54584047/209916967-50de9488-b37f-42fb-a93d-b56c6490899d.png)
 
-> 白色版面：上下滑動翻頁，左右滑動換項目。
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917035-1646e452-b7d7-4a40-a3fb-da4ca6072fc4.png)
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917078-ae6a1e2c-8149-4965-9f9f-59f34982a107.png)
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917078-ae6a1e2c-8149-4965-9f9f-59f34982a107.png)
 
 
 ### ＊ 字彙後面跟隨相關 Emoji（ opencc 功能）
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917167-a97ecccc-210a-4b2a-a1a4-0d4ea65a59c4.png)
+- 一般輸入文字時。
+
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917167-a97ecccc-210a-4b2a-a1a4-0d4ea65a59c4.png)
 
 
-### ＊ 數字鍵盤（主鍵盤 ✻ 鍵位向上滑動）
+### ＊ 數字鍵盤
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917221-560bedf4-d508-4967-9aff-99a4cc2817d6.png)
+- 主鍵盤「 ✽ 」向上滑動。
 
-### ＊ 方向鍵盤（主鍵盤 Shift 鍵位向上滑動）
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917221-560bedf4-d508-4967-9aff-99a4cc2817d6.png)
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917289-2c9a6b92-dab1-44a0-b43f-c660e3ab3c0d.png)
+### ＊ 方向鍵盤
+
+- 主鍵盤「 Shift 」鍵位向上滑動。
+
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917289-2c9a6b92-dab1-44a0-b43f-c660e3ab3c0d.png)
 
 ### ＊ 剪貼簿
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917315-610a8418-0220-4ba1-9101-8908698bc952.png)
+- 主鍵盤長按「 ✽ 」（「 ↱▤ 」）。
 
-### ＊ 鍵盤設定頁面（主鍵盤長按空白鍵）
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917315-610a8418-0220-4ba1-9101-8908698bc952.png)
 
-![圖片](https://user-images.githubusercontent.com/54584047/209917344-7491fdbb-9938-4304-8d8d-7623408ed0c3.png)
+### ＊ 鍵盤設定頁面
+
+- 主鍵盤長按「空白鍵」
+
+   ![圖片](https://user-images.githubusercontent.com/54584047/209917344-7491fdbb-9938-4304-8d8d-7623408ed0c3.png)
 
 
 ## 【說明】
