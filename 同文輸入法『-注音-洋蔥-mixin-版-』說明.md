@@ -156,7 +156,7 @@
  
 ## 【衍伸方案】
 
-### * 《洋蔥手機注音mixinS》 bpmfmobilemixins.schema.yaml
+### ＊ 《洋蔥手機注音mixinS》 bpmfmobilemixins.schema.yaml
 
 - 為上方說明之方案。
 
