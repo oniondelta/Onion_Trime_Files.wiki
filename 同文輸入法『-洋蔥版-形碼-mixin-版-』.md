@@ -12,7 +12,7 @@
 
 - 以上兩點設置，為了讓 ascii_mode 英文模式下，標點符號輸入時，全形半形較清楚。
 
-   <img src="https://user-images.githubusercontent.com/54584047/209936984-dcf0ae2a-3f0f-404e-91ec-92f10f51a28d.png" alt="Cover" height=320 />
+   <img src="https://user-images.githubusercontent.com/54584047/209936984-dcf0ae2a-3f0f-404e-91ec-92f10f51a28d.png" alt="Cover" height=320 /><br>
 
 
 ## 【說明】
