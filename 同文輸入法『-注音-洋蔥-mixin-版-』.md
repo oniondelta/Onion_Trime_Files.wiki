@@ -87,7 +87,7 @@
 
 - 詞庫有的詞，可在選單中選到。詞庫沒的詞，選字後可自動記憶。
 
-   ![圖片](https://user-images.githubusercontent.com/54584047/209925811-f77d0e5e-2d71-41ac-ade9-bf4b29bca1e3.png)
+    <img src="https://user-images.githubusercontent.com/54584047/209925811-f77d0e5e-2d71-41ac-ade9-bf4b29bca1e3.png" alt="Cover" width=450 /><br>
 
 
 ### ＊ 外語〔次後綴〕
