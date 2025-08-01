@@ -2,7 +2,7 @@
 
 - 長按：輸出該鍵位上方標識之標點符號和功能
 
-   ![圖片](https://user-images.githubusercontent.com/54584047/209924604-4824ce86-6d9d-4388-bdce-990aabd3dd81.png)
+<img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/mix-in_description.png" alt="介紹PURE" width="800" />
 
 
 ## 【虛擬鍵盤】
@@ -17,7 +17,7 @@
 
 - 以上兩點設置，為了讓 ascii_mode 英文模式下，標點符號輸入時，全形半形較清楚。
 
-   ![圖片](https://user-images.githubusercontent.com/54584047/209924739-6a1f5008-76e0-4858-9b1f-72852ce74590.png)
+<img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/onion_mobile_01.png" alt="介紹1" width="450" />
 
 
 ## 【說明】
