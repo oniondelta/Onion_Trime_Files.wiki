@@ -2,7 +2,7 @@
 
 - 長按：輸出該鍵位上方標識之標點符號和功能
 
-  <img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/mix-in_description.png" alt="介紹PURE" width="800" />
+  <img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/mix-in_description.png" alt="介紹PURE" width="750" />
 
 
 ## 【虛擬鍵盤】
