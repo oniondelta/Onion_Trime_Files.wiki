@@ -17,7 +17,7 @@
 
 - 以上兩點設置，為了讓 ascii_mode 英文模式下，標點符號輸入時，全形半形較清楚。
 
-  <img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/onion_mobile_01.png" alt="介紹1" width="450" />
+  <img src="https://github.com/oniondelta/Onion_Trime_Files/blob/main/img/onion_mobile_01.png" alt="介紹1" width="460" />
 
 
 ## 【說明】
